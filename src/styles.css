@@ -1,0 +1,45 @@
+:root {
+  --green: #0c5a1e;
+  --gold: #f5c400;
+  --red: #9d1c20;
+  --bg: #f7f6ea;
+  --card: #fff;
+  --text: #122414;
+  --line: #e2cf7a;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 'Hind Siliguri', sans-serif; background: var(--bg); color: var(--text); }
+header { background: linear-gradient(#0c5a1e, #08401a); color: #fff; border-bottom: 4px solid var(--gold); padding: 10px 16px; }
+.brand { display: flex; align-items: center; gap: 10px; max-width: 1100px; margin: auto; }
+.brand b { color: #ffe14d; font-size: 20px; }
+.brand-logo { width: 210px; height: 210px; object-fit: contain; display: block; margin: 10px auto 20px; }
+.brand-logo.small { width: 52px; height: 52px; border-radius: 50%; margin: 0; background: #fff; }
+nav { display: flex; gap: 4px; overflow-x: auto; max-width: 1100px; margin: 8px auto 0; }
+nav a, .nav-button { color: #fff; text-decoration: none; padding: 7px 12px; white-space: nowrap; border: 0; background: transparent; font: inherit; cursor: pointer; }
+nav a.on { border-bottom: 3px solid #fff; }
+main { max-width: 900px; margin: auto; padding: 16px; }
+h1, h2 { font-family: 'Noto Serif Bengali', serif; }
+.hero { text-align: center; }
+.card { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.narrow { max-width: 520px; margin-inline: auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.stat { display: flex; flex-direction: column; }
+.stat strong { font-size: 28px; }
+input, select, textarea, button { font: inherit; width: 100%; padding: 9px; border: 1px solid #d7d4b7; border-radius: 8px; background: #fff; color: var(--text); margin: 4px 0; }
+button, .button { display: inline-block; background: var(--green); color: #fff; cursor: pointer; border: 0; text-decoration: none; text-align: center; border-bottom: 3px solid #d4a900; padding: 9px 12px; }
+button:disabled { opacity: .6; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+td, th { border-bottom: 1px solid #ded9bb; padding: 7px; text-align: left; }
+th { background: #faf7df; }
+.alert { background: #fff1f1; border: 1px solid #d8a0a0; color: #8b1d1d; border-radius: 8px; padding: 10px; margin-bottom: 12px; }
+a { color: var(--red); }
+label { display: block; }
+
+@media (max-width: 600px) {
+  main { padding: 10px; }
+  .brand b { font-size: 16px; }
+  .brand-logo { width: 150px; height: 150px; }
+  .brand-logo.small { width: 52px; height: 52px; }
+}
